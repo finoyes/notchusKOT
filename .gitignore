@@ -1,0 +1,28 @@
+# Gradle
+.gradle/
+build/
+app/build/
+
+# Local config
+local.properties
+
+# IntelliJ / Android Studio
+*.iml
+.idea/
+*.iws
+out/
+
+# Keystore
+*.jks
+*.keystore
+
+# Log / output files
+*.txt
+crash*.txt
+adb_check.txt
+build_output.txt
+crash_log.txt
+
+# OS
+.DS_Store
+Thumbs.db

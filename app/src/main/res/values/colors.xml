@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="chip_bg">#FF2C2C2E</color>
+    <color name="primary">#FFFF6B6B</color>
+    <color name="primary_dark">#FFE05555</color>
+    <color name="surface_dark">#FF0D0D0D</color>
+    <color name="surface_card">#FF1A1A1C</color>
+    <color name="surface_elevated">#FF232325</color>
+    <color name="on_surface">#FFFFFFFF</color>
+    <color name="on_surface_secondary">#99FFFFFF</color>
+    <color name="on_surface_tertiary">#4DFFFFFF</color>
+    <color name="divider">#1AFFFFFF</color>
+    <color name="pomodoro_green">#FF4CAF50</color>
+    <color name="pomodoro_yellow">#FFFFC107</color>
+    <color name="pomodoro_red">#FFF44336</color>
+    <color name="priority_high">#FFFF453A</color>
+    <color name="priority_medium">#FFFFD60A</color>
+    <color name="priority_low">#FF30D158</color>
+    <color name="accent_coral">#FFFF6B6B</color>
+    <color name="accent_blue">#FF5B8DEF</color>
+    <color name="accent_purple">#FF9D6BFF</color>
+    <color name="accent_teal">#FF4DD9AC</color>
+</resources>

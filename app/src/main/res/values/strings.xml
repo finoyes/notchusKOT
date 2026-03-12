@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Notchus</string>
+    <string name="accessibility_service_description">Allows triggering the Notchus capture panel via volume key shortcuts.</string>
+</resources>
